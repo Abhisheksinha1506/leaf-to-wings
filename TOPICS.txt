@@ -1,0 +1,7 @@
+casual
+garden
+html5
+snake
+browser-game
+html5-canvas
+javascript
