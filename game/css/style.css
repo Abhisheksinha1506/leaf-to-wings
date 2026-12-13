@@ -1,2 +1,2 @@
-body{margin:0;background:#000;display:flex;justify-content:center;align-items:center;min-height:100vh}
-canvas{background:#1b3a1b;border:2px solid #fb8c00;max-width:98vw}
+body{margin:0;background:radial-gradient(1000px 700px at 50% 15%,#2a4a1e,#0f200c);display:flex;justify-content:center;align-items:center;min-height:100vh;padding:14px;box-sizing:border-box}
+canvas{background:#1b3a1b;border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.65),0 0 0 1px #3a5a2a,0 0 50px rgba(251,140,0,.15);max-width:98vw;max-height:94vh;width:auto;height:auto}
