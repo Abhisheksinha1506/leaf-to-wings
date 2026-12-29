@@ -8,6 +8,9 @@ Help a hungry caterpillar eat its way through three gardens and become a butterf
 
 **Play it:** https://leaf-to-wings.vercel.app
 
+
+![leaf-to-wings Architecture](docs/architecture.svg)
+
 ## Features
 - **Snake-chain caterpillar** — the head steers, body segments trail at fixed
   spacing; eating leaves grows the chain up to 8 segments.
